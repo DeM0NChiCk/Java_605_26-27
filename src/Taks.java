@@ -16,6 +16,9 @@ public class Taks {
             destination = currentYear;
         }
 
+        float aaaa = 0.0F;
+        long lo = 14;
+
         System.out.println("Вы прибыли в " + destination + " год!");
 
         int speed = Integer.parseInt(args[1]);
