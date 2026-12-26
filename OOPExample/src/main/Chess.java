@@ -1,11 +1,14 @@
-package OOPExample.src.main;
+package main;
 
-import OOPExample.src.model.Chesspiece;
-import OOPExample.src.model.Pole;
+import interfaces.GamePlay;
+import interfaces.Printer;
+import model.Chesspiece;
+import model.Pole;
 
-public class Chess {
+public class Chess implements Printer, GamePlay {
     private Chesspiece[] chesspieces;
     private Pole pole;
+    protected int count;
 
     public Chess(Chesspiece[] chesspieces, Pole pole) {
         this.chesspieces = chesspieces;
@@ -16,9 +19,22 @@ public class Chess {
         this.pole = pole;
     }
 
-    public Chess() {}
+//    public Chess() {}
 
+    @Override
     public void play() {
 
     };
+
+    protected void move() {}
+
+    @Override
+    public void print() {
+
+    }
+
+    @Override
+    public void scanner(String s) {
+
+    }
 }

@@ -1,8 +1,9 @@
-package OOPExample.src.main;
+package main;
 
-import OOPExample.src.model.Chesspiece;
-import OOPExample.src.model.Pole;
-import OOPExample.src.model.Student;
+import interfaces.Printer;
+import model.Chesspiece;
+import model.Pole;
+import model.Student;
 
 public class Main {
     public static void main(String[] args) {
@@ -36,5 +37,24 @@ public class Main {
         chess.play();
 
         Student luntik = new Student(20, 23432);
+
+        ExmapleAbs exmapleAbs = new ExmapleAbs() {
+            @Override
+            public void pause() {
+
+            }
+        };
+
+        exmapleAbs.go();
+        exmapleAbs.pause();
+
+        Printer printerChess = chess;
+        printerChess.print();
+        printerChess.scanner("Hello World");
+
+        Printer printerPeshka = chesspiecePeshka1;
+        printerPeshka.scanner(TITLE_1);
+        printerPeshka.print();
+        printerPeshka.print(TITLE_1);
     }
 }

@@ -1,4 +1,4 @@
-package OOPExample.src.model;
+package model;
 
 public class Student {
     private String surname;

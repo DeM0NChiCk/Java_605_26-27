@@ -1,6 +1,9 @@
-package OOPExample.src.model;
+package model;
 
-public class Chesspiece {
+import interfaces.GamePlay;
+import interfaces.Printer;
+
+public class Chesspiece implements Printer, GamePlay {
     private String color;
     private int x;
     private int y;
@@ -55,5 +58,25 @@ public class Chesspiece {
 
     public void setStatus(boolean status) {
         this.status = status;
+    }
+
+    @Override
+    public void play() {
+
+    }
+
+    @Override
+    public void print() {
+
+    }
+
+    @Override
+    public void scanner(String s) {
+
+    }
+
+    @Override
+    public void print(String s) {
+        Printer.super.print(s);
     }
 }

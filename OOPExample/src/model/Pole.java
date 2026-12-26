@@ -1,4 +1,4 @@
-package OOPExample.src.model;
+package model;
 
 public class Pole {
     public int [][] x_y;
